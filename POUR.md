@@ -1,0 +1,14 @@
+## POUR
+
+### Perceivable - 
+Users should be able to perceive/recognize/ the information being presented. Content of your side should be made available to all. 
+
+### Operable - 
+Users must be able to operate/interact the interface - via mouse, touch, keyboard or any other method.
+
+### Understandable 
+Users must be able to understand the information, as well as the operation of the user interface. understandable content and predictable interactions
+
+### Robust
+Users must be able to access the content as technology advances
+
