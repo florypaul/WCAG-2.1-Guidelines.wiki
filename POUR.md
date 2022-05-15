@@ -10,5 +10,5 @@ Users must be able to operate/interact the interface - via mouse, touch, keyboar
 Users must be able to understand the information, as well as the operation of the user interface. understandable content and predictable interactions
 
 ### Robust
-Users must be able to access the content as technology advances
+Users must be able to access the content as technology advances. Site should work in all browsers, devices and assistive technologies. 
 
